@@ -1,0 +1,13 @@
+1:
+I forked the repository to my own adress "github.com/Fynnstor/Rechnernetze-SoSe-2026-Uebung-1" and tried to understand the code. I had a few difficulties as i only worked with Python until now and Java was a new language for me, though I seem to understand the structure of the ring and the main workings of the program.
+
+I got the code running on my local machine, and the terminal outputs can be found in ".../01outputs.txt".
+
+
+2:
+I encountered a problem, even when running the priogram on two of my local machienes as the windows firewall prevented the communication.
+
+
+3:
+Wireshark works great and, if looking at the loopback channel, it is easy to trace the communication in real time.
+Because i had trouble with my firewalls, a look at the Ethernet and WLan channels was uneventfull.
