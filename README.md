@@ -25,3 +25,30 @@ node can join by running `java -jar TokenRingUDP.jar <ip> <port>` for any `<ip>`
 and `<port`> of a node already part of the ring.
 
 
+## Übung 1 – Majd Abass
+
+### Aufgabe 1: Token Ring lokal
+
+Ich habe das Token-Ring-Programm lokal mit zwei Knoten gestartet.
+
+**Erster Knoten:**
+```bash
+java -jar TokenRingUDP.jar
+
+Ausgabe:
+
+UDP endpoint is (192.168.1.94, 57011)
+
+Zweiter Knoten:
+
+java -jar TokenRingUDP.jar 192.168.1.94 57011
+
+Beobachtung:
+Ein Ring mit zwei Mitgliedern wurde erfolgreich aufgebaut:
+
+Token: seq=..., #members=2 (192.168.1.94, 57011) (192.168.1.94, 49525)
+
+Der Token wird kontinuierlich weitergegeben und die Sequenznummer erhöht sich.
+
+Ergebnis:
+Der Token Ring funktioniert lokal korrekt mit zwei Knoten.
