@@ -70,3 +70,50 @@ Es standen keine weiteren echten Teilnehmer zur Verfügung. Ein größerer Ring 
 
 Ergebnis:
 Ein stabiler Token Ring mit zwei Knoten wurde erfolgreich aufgebaut und dokumentiert.
+
+
+### Aufgabe 3: Wireshark
+
+Ich habe Wireshark installiert und die Kommunikation des Token-Ring-Programms mitgeschnitten.
+
+Dazu wurden zwei Instanzen des Programms gestartet:
+
+```bash
+& "C:\Users\HP\.jdks\temurin-21.0.11\bin\java.exe" -jar TokenRingUDP.jar
+```
+
+und:
+
+```bash
+& "C:\Users\HP\.jdks\temurin-21.0.11\bin\java.exe" -jar TokenRingUDP.jar 192.168.1.94 60071
+```
+
+In Wireshark wurde zunächst folgender Display Filter verwendet:
+
+```text
+udp
+```
+
+Anschließend wurde ein genauerer Filter mit den verwendeten Ports genutzt:
+
+```text
+udp.port == 60071 || udp.port == 54299
+```
+
+Beobachtung:
+Die Token-Ring-Kommunikation erfolgt über UDP. In Wireshark sind die Nachrichten als UDP-Pakete sichtbar, die zwischen den beiden Ports ausgetauscht werden. Die Pakete wechseln kontinuierlich zwischen den Ports, was die Weitergabe des Tokens zeigt.
+
+Problem:
+Zu Beginn war nicht klar, welche Java-Version verwendet werden muss, da ein Fehler aufgrund einer inkompatiblen Version auftrat.
+
+Lösung:
+Es wurde die korrekte Java-Version (Java 21) aus IntelliJ verwendet, indem der vollständige Pfad zur Java-Executable angegeben wurde.
+
+Weiteres Problem:
+Es war zunächst unklar, welches Netzwerk-Interface in Wireshark verwendet werden muss.
+
+Lösung:
+Der "Adapter for loopback traffic capture" wurde verwendet, da der Token Ring lokal auf einem Rechner ausgeführt wurde.
+
+Ergebnis:
+Die Token-Ring-Kommunikation konnte erfolgreich mit Wireshark aufgezeichnet und gefiltert werden.
