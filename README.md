@@ -34,14 +34,15 @@ Ich habe das Token-Ring-Programm lokal mit zwei Knoten gestartet.
 **Erster Knoten:**
 ```bash
 java -jar TokenRingUDP.jar
-
+```
 Ausgabe:
 
 UDP endpoint is (192.168.1.94, 57011)
 
-Zweiter Knoten:
-
+**Zweiter Knoten:**
+```bash
 java -jar TokenRingUDP.jar 192.168.1.94 57011
+```
 
 Beobachtung:
 Ein Ring mit zwei Mitgliedern wurde erfolgreich aufgebaut:
@@ -53,12 +54,11 @@ Der Token wird kontinuierlich weitergegeben und die Sequenznummer erhöht sich.
 Ergebnis:
 Der Token Ring funktioniert lokal korrekt mit zwei Knoten.
 
-
 ### Aufgabe 2: Teamwork
 
 Da keine weiteren Teilnehmer verfügbar waren, wurde der Token Ring lokal mit mehreren Instanzen getestet.
 
-**Stabil erreicht wurde ein Ring mit zwei Knoten:**
+Stabil erreicht wurde ein Ring mit zwei Knoten:
 
 Token: seq=..., #members=2 (192.168.1.94, 64469) (192.168.1.94, 52922)
 
