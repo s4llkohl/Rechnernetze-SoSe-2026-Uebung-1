@@ -2,7 +2,7 @@
 
 ---
 # Aufgabe 2
-Wir haben einen Ring mit 2 Computern gemacht.
+Wir haben einen Ring mit 2 Computern gemacht. 
 
 | Teilnehmer   | IP              | Port  |
 |--------------|-----------------|-------|
