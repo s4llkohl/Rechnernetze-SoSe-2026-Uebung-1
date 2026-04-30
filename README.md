@@ -52,3 +52,21 @@ Der Token wird kontinuierlich weitergegeben und die Sequenznummer erhöht sich.
 
 Ergebnis:
 Der Token Ring funktioniert lokal korrekt mit zwei Knoten.
+
+
+### Aufgabe 2: Teamwork
+
+Da keine weiteren Teilnehmer verfügbar waren, wurde der Token Ring lokal mit mehreren Instanzen getestet.
+
+**Stabil erreicht wurde ein Ring mit zwei Knoten:**
+
+Token: seq=..., #members=2 (192.168.1.94, 64469) (192.168.1.94, 52922)
+
+Beobachtung:
+Der Token wurde zwischen beiden Knoten weitergegeben. Die Ausgabe zeigte die Sequenznummer, die Ringgröße und die IP-Adressen/Ports der beteiligten Knoten.
+
+Probleme:
+Es standen keine weiteren echten Teilnehmer zur Verfügung. Ein größerer Ring mit mehreren echten Rechnern konnte daher nicht getestet werden.
+
+Ergebnis:
+Ein stabiler Token Ring mit zwei Knoten wurde erfolgreich aufgebaut und dokumentiert.
